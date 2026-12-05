@@ -68,3 +68,56 @@ footer {
   color: var(--muted);
   font-size: 0.9rem;
 }
+.app-icon {
+  width: 5.5rem;
+  height: 5.5rem;
+  border-radius: 22%;
+  display: block;
+  margin: 0 0 1rem;
+}
+.store-badge {
+  display: inline-block;
+  margin-top: 1.15rem;
+  line-height: 0;
+}
+.store-badge img {
+  display: block;
+  height: 60px;
+  width: auto;
+}
+.store-badge:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+footer .store-badge {
+  margin: 0 0 1rem;
+}
+.shot-row {
+  display: flex;
+  gap: 0.85rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  padding: 0.15rem 0 0.75rem;
+  margin: 0.25rem 0 0.5rem;
+}
+.shot-row figure {
+  margin: 0;
+  flex: 0 0 11.5rem;
+  scroll-snap-align: start;
+}
+.shot-row img {
+  width: 100%;
+  height: auto;
+  border-radius: 1.25rem;
+  border: 1px solid var(--rule);
+  background: var(--card);
+  display: block;
+}
+.shot-row figcaption {
+  margin-top: 0.45rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.875rem;
+}

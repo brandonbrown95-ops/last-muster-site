@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brandonbrown95-ops.github.io/last-muster-site/sitemap.xml
